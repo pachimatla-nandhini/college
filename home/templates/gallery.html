@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Gallery - AI Assistant Project</title>
+<button onclick="location.href='/'">Home</button>
+<button onclick="location.href='/gallery/'">Gallery</button>
+<button onclick="location.href='/campus/'">Campus</button>
+<button onclick="location.href='/campuslife/'">Campus Life</button>
+<button onclick="location.href='/placement/'">Placement</button>
+<button onclick="location.href='/login/'">Login</button>
+<button onclick="location.href='/register/'">Register</button>
+
+<p>This is our college project website.</p>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin:0;
+            background:#f4f4f4;
+            text-align:center;
+        }
+        .nav-buttons{
+margin:20px;
+}
+
+button{
+padding:10px 20px;
+margin:5px;
+border:none;
+background:#007bff;
+color:white;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+        h1{
+            background:#333;
+            color:white;
+            padding:20px;
+            margin:0;
+        }
+
+        .gallery{
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+            gap:15px;
+            padding:30px;
+        }
+
+        .gallery img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+            border-radius:10px;
+            transition:0.3s;
+        }
+
+        .gallery img:hover{
+            transform:scale(1.05);
+        }
+    </style>
+
+</head>
+
+<body>
+
+<h1>Project Gallery</h1>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1677442135136-760c813028c0">
+<img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485">
+<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+<img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232">
+<img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769">
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Campus - College Website</title>
+<button onclick="location.href='/'">Home</button>
+<button onclick="location.href='/gallery/'">Gallery</button>
+<button onclick="location.href='/campus/'">Campus</button>
+<button onclick="location.href='/campuslife/'">Campus Life</button>
+<button onclick="location.href='/placement/'">Placement</button>
+<button onclick="location.href='/login/'">Login</button>
+<button onclick="location.href='/register/'">Register</button>
+
+<p>This is our college project website.</p>
+
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+        }
+
+        header{
+            background:#2c3e50;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+        .nav-buttons{
+margin:20px;
+}
+
+button{
+padding:10px 20px;
+margin:5px;
+border:none;
+background:#007bff;
+color:white;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+
+button:hover {
+background:#0056b3;
+}
+
+        .campus-container{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            padding:30px;
+            gap:20px;
+        }
+
+        .campus-box{
+            background:white;
+            width:300px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+            overflow:hidden;
+            text-align:center;
+        }
+
+        .campus-box img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+
+        .campus-box h3{
+            margin:10px 0;
+        }
+
+        .campus-box p{
+            padding:0 15px 15px;
+            color:#555;
+        }
+
+        .campus-box:hover{
+            transform:scale(1.05);
+            transition:0.3s;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Our Campus</h1>
+    <p>Explore our beautiful college campus</p>
+</header>
+
+
+<div class="campus-container">
+
+<div class="campus-box">
+<img src="https://images.unsplash.com/photo-1562774053-701939374585">
+<h3>Main Building</h3>
+<p>The main building includes classrooms, administration offices, and labs.</p>
+</div>
+
+<div class="campus-box">
+<img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1">
+<h3>Library</h3>
+<p>Our library provides thousands of books and digital learning resources.</p>
+</div>
+
+<div class="campus-box">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+<h3>Computer Lab</h3>
+<p>Modern computer labs with high-speed internet and latest technology.</p>
+</div>
+
+</div>
+
+</body>
+</html>
